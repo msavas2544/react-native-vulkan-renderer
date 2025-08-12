@@ -1,0 +1,12 @@
+GLFW kütüphanesini yüklemek için:
+
+1. https://www.glfw.org/download.html adresinden uygun GLFW sürümünü indirin.
+2. Dosyaları projeye ekleyin veya sisteminize kurun.
+3. CMakeLists.txt dosyasına aşağıdaki satırı ekleyin:
+
+find_package(glfw3 REQUIRED)
+
+target_link_libraries(VulkanDemo Vulkan::Vulkan glfw)
+
+Alternatif olarak vcpkg veya başka bir paket yöneticisi ile de kurabilirsiniz:
+vcpkg install glfw3
